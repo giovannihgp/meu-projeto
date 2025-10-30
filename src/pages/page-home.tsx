@@ -1,5 +1,4 @@
 import Container from "../components/container";
-import Text from "../components/text";
 import Card from "../components/card";
 import type { Marca } from "../types/marca";
 import type { Modelo } from "../types/modelo";
@@ -31,16 +30,25 @@ export default function PageHome() {
                 </div>
             </section>
             <Container>
-                <Card className="mt-14 p-10 max-w-4xl mx-auto shadow-xl rounded-3xl border border-gray-100 bg-white/80 backdrop-blur-sm">
-                    <Text as="h2" className="text-center font-bold text-2xl pb-4 text-gray-800">
+                <Card className="mt-14 mb-5 p-10 max-w-4xl mx-auto shadow-xl rounded-3xl border border-gray-100 bg-white/80 backdrop-blur-sm">
+                    <p className="text-center font-bold text-2xl pb-7">
                         Sobre o projeto
-                    </Text>
-                    <Text as="p" className="text-gray-600 leading-relaxed">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in ligula mi. Praesent mattis risus eget elit tincidunt malesuada. Nunc ut tempus quam, vel gravida enim. Quisque volutpat porttitor vestibulum. Etiam facilisis augue urna, non iaculis quam tristique cursus. Vivamus viverra tortor eget lectus pharetra egestas. Curabitur sed leo velit. Donec iaculis sagittis libero, quis iaculis metus faucibus pharetra. Nullam tincidunt, ante eu ornare molestie, ex dolor ultrices augue, nec suscipit leo elit vel libero. Morbi in tincidunt eros. Cras ligula ante, tincidunt eu euismod ac, sodales sed magna. Etiam eget molestie enim.
-                    </Text>
-                    <Text as="p" className="mt-4 text-gray-600 leading-relaxed">
-                        Ut efficitur laoreet blandit. Sed fringilla, purus a auctor gravida, quam risus vestibulum ante, vel maximus purus felis pretium nibh. Nam dolor lectus, hendrerit id ipsum nec, tempus blandit justo. Sed condimentum risus eu dolor tristique, sed scelerisque augue finibus. Nam et libero ligula. Nullam eget nunc et leo tincidunt malesuada vel ut dolor. Sed auctor eleifend lectus at ullamcorper. Curabitur pellentesque nunc et velit semper, ac lacinia nisl fermentum. Duis convallis fermentum turpis sit amet semper. Nunc imperdiet laoreet volutpat. Vestibulum pharetra aliquam quam, quis posuere enim porta sit amet. Proin sodales elit sit amet ornare cursus.
-                    </Text>
+                    </p>
+                    <p className="leading-relaxed">
+                        Este projeto consiste em um site dinâmico que integra tecnologias modernas no front-end e uma base sólida no back-end. 
+                    </p>
+                    <p className="leading-relaxed pb-1">    
+                        A interface foi desenvolvida do zero utilizando <span className="font-semibold"> React + TypeScript (Vite)</span>, buscando boa performance, organização e experiência de usuário.
+                    </p>
+                    <p className="leading-relaxed pt-1">
+                        No back-end, utilizei uma estrutura em <span className="font-semibold">Laravel (PHP)</span> que já havia sido criada anteriormente, quando eu estava estudando sobre APIs e desenvolvimento server-side. Esse projeto original fazia parte de um sistema de <span className="font-semibold">aluguel de carros</span>, permitindo cadastrar <span className="font-semibold">marcas, modelos, veículos e descrições</span>.
+                    </p>
+                    <p className="leading-relaxed pb-1">
+                        Como essa base já estava funcional e bem estruturada, decidi <span className="font-semibold">reaproveitá-la</span> em vez de criar tudo novamente. Isso tornou o desenvolvimento mais ágil e permitiu focar na evolução do front-end.
+                    </p>
+                    <p className="leading-relaxed pt-1">
+                        Para este site dinâmico, implementei principalmente as funcionalidades de <span className="font-semibold">marcas e modelos</span>, pois estender para veículos e demais informações demandaria mais tempo do que eu tinha disponível no momento. Ainda assim, o projeto reflete bem a integração entre front-end e back-end e consolida meus estudos em <span className="font-semibold">React, TypeScript e Laravel</span>, além do uso de CRUDs completos.
+                    </p>
                 </Card>
             </Container>
             <section className="py-20 bg-gray-50 my-7">
