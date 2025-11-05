@@ -133,7 +133,9 @@ export default function ModeloList({ modelos, marcas, setModelos, children }: Mo
                 {modelos.map((m) => (
                     <li
                         key={m.id}
-                        className="bg-white border border-gray-200 px-4 py-2 rounded-lg hover:shadow-md shadow-sm transition-all"
+                        className={`border content-center px-4 py-2 rounded-lg hover:shadow-md shadow-sm transition-all min-h-[61px]
+                            ${confirmarRemoverId === m.id ? "border-red-200 bg-red-50" : "bg-white border-gray-200"}`
+                        }
                     >
                         {editandoId === m.id ? (
                             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -262,11 +264,11 @@ export default function ModeloList({ modelos, marcas, setModelos, children }: Mo
                                 </div>
                             </div>
                         ) : confirmarRemoverId === m.id ? (
-                            <div className="flex flex-col gap-2">
+                            <div className="flex gap-2 items-center">
                                 <span className="text-red-600 font-medium">
                                     Tem certeza que deseja remover o modelo "{m.nome}" ?
                                 </span>
-                                <div className="flex gap-2 items-center mt-2">
+                                <div className="flex flex-2 gap-2 items-center justify-end">
                                     <button
                                         onClick={() => handleDelete(m.id)}
                                         className="bg-red-600 hover:bg-red-700 text-white rounded-md font-semibold px-2 py-1"

@@ -14,7 +14,7 @@ export default function ModelosPage() {
     const [loadingInicial, setLoadingInicial] = useState(true);
 
     const [paginaAtual, setPaginaAtual] = useState(1);
-    const porPagina = 7;
+    const porPagina = 5;
 
     const modelosPagina = modelos.slice((paginaAtual - 1) * porPagina, paginaAtual * porPagina);
 
@@ -73,7 +73,9 @@ export default function ModelosPage() {
                         itemsPorPage={porPagina}
                         paginaAtual={paginaAtual}
                         setPaginaAtual={setPaginaAtual}
-                    />
+                    >
+                        modelos
+                    </Paginacao>
                 </ModeloList>
             </div>
         </div>

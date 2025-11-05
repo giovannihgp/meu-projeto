@@ -20,7 +20,7 @@ export default function Header() {
                     to="/"
                     className="text-2xl font-extrabold tracking-tight text-blue-600 dark:text-purple-400 hover:opacity-90 transition-opacity"
                 >
-                    Giovanni<span className="text-gray-500 dark:text-gray-400">.dev</span>
+                    Auto<span className="text-gray-500 dark:text-gray-400">Hub</span>
                 </Link>
 
                 <button

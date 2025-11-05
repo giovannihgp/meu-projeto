@@ -1,20 +1,28 @@
 import Card from "../components/card";
-import Text from "../components/text";
 
 export default function PageBlog() {
 
   return (
     <div className="min-h-screen bg-gray-100 p-8 mt-39">
-        <Card className="p-9 max-w-3xl">
-            <Text as="h1" className="text-center text-3xl font-semibold mb-4 text-gray-800">
-                Blog automotivo
-            </Text>
-            <Text as="p">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. In porttitor vitae mauris ut malesuada. Nunc egestas ut ex et rhoncus. Etiam blandit cursus elit eget vehicula. Curabitur ultricies turpis neque, ut sollicitudin arcu feugiat ac. Cras aliquam eu magna ac efficitur. Cras sed est non tellus finibus tristique posuere et turpis. Ut tempor ante at est malesuada rutrum. Duis eros dui, porttitor ut mi id, interdum sodales est. Etiam scelerisque tortor et maximus imperdiet. Maecenas consectetur ex vel arcu dignissim, nec gravida elit fermentum. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Pellentesque dictum, enim tincidunt consequat posuere, lectus justo vulputate nulla, vitae eleifend libero magna venenatis leo. Suspendisse suscipit massa non dolor egestas convallis. Integer a consectetur quam, a elementum felis. Praesent sodales odio quis quam molestie, iaculis placerat dui lobortis.
-            </Text>
-            <Text as="p" className="pt-5">
-                Aenean condimentum feugiat ipsum, ut fringilla sem volutpat nec. Nunc vitae dolor dignissim augue dignissim pretium nec sit amet felis. Nullam id massa id lectus sodales aliquam. Aenean viverra tellus sit amet placerat euismod. Praesent tristique finibus lectus a tristique. In mi tortor, condimentum ut nulla vitae, eleifend congue sem. Nam sit amet odio in felis efficitur luctus ultricies non mauris. Pellentesque vulputate dapibus velit et bibendum. Etiam ornare, quam sed congue mattis, lorem augue consequat dui, a cursus dui quam ut risus. Praesent mauris augue, pretium quis augue sed, blandit bibendum ipsum. Nulla pretium interdum purus non dignissim. Vestibulum dui tortor, sollicitudin nec laoreet vel, iaculis vel augue
-            </Text>
+        <Card className="mt-14 mb-5 p-10 max-w-4xl mx-auto shadow-xl rounded-3xl border border-gray-100 bg-white/80 backdrop-blur-sm">
+            <p className="text-center font-bold text-2xl pb-7">
+                Sobre o projeto
+            </p>
+            <p className="leading-relaxed">
+                Este projeto consiste em um site dinâmico que integra tecnologias modernas no front-end e uma base sólida no back-end. 
+            </p>
+            <p className="leading-relaxed pb-1">    
+                A interface foi desenvolvida do zero utilizando <span className="font-semibold"> React + TypeScript (Vite)</span>, buscando boa performance, organização e experiência de usuário.
+            </p>
+            <p className="leading-relaxed pt-1">
+                No back-end, utilizei uma estrutura em <span className="font-semibold">Laravel (PHP)</span> que já havia sido criada anteriormente, quando eu estava estudando sobre APIs e desenvolvimento server-side. Esse projeto original fazia parte de um sistema de <span className="font-semibold">aluguel de carros</span>, permitindo cadastrar <span className="font-semibold">marcas, modelos, veículos e descrições</span>.
+            </p>
+            <p className="leading-relaxed pb-1">
+                Como essa base já estava funcional e bem estruturada, decidi <span className="font-semibold">reaproveitá-la</span> em vez de criar tudo novamente. Isso tornou o desenvolvimento mais ágil e permitiu focar na evolução do front-end.
+            </p>
+            <p className="leading-relaxed pt-1">
+                Para este site dinâmico, implementei principalmente as funcionalidades de <span className="font-semibold">marcas e modelos</span>, pois estender para veículos e demais informações demandaria mais tempo do que eu tinha disponível no momento. Ainda assim, o projeto reflete bem a integração entre front-end e back-end e consolida meus estudos em <span className="font-semibold">React, TypeScript e Laravel</span>, além do uso de CRUDs completos.
+            </p>
         </Card>
     </div>
   );

@@ -71,7 +71,9 @@ export default function MarcasPage() {
                         itemsPorPage={porPagina}
                         paginaAtual={paginaAtual}
                         setPaginaAtual={setPaginaAtual}
-                    />
+                    >
+                        marcas
+                    </Paginacao>
                 </MarcaList>
             </div>
         </div>

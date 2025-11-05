@@ -77,7 +77,7 @@ export default function MarcaForm({ onAdd, carregando, marcas } : MarcaFormProps
                 </button>
             </div>
         </div>
-        <div className="min-h-[48px] mb-1 mt-3">
+        <div className="min-h-12 mb-1 mt-3">
             {erro && <p className="text-red-600 bg-red-50 border border-red-200 rounded-md p-2 mb-4 text-center font-semibold text-sm">{erro}</p>}
             {sucesso && <p className="text-green-600 bg-green-50 border border-green-200 rounded-md p-2 mb-4 text-center font-semibold">{sucesso}</p>}
             {erroNome && <p className="text-orange-600 bg-orange-50 border border-orange-200 rounded-md p-2 mb-4 text-center font-semibold">{erroNome}</p>}

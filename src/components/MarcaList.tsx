@@ -77,7 +77,9 @@ export default function MarcaList({ marcas, modelos, setMarcas, children }: Marc
                     return (
                         <li 
                             key={m.id} 
-                            className="flex flex-col justify-between bg-gray-50 px-4 py-2 rounded-lg border hover:bg-gray-100 transition min-h-[61px]"
+                            className={`content-center px-4 py-2 rounded-lg border hover:shadow-md shadow-sm transition-all min-h-[61px]
+                                ${confirmarDeletId === m.id ? "bg-red-50 border-red-200" : "bg-white border-gray-200 hover:bg-gray-50"}`
+                            }
                             >
                             {editandoId === m.id ? (
                                 <div className="flex flex-1 items-center gap-2">
@@ -93,13 +95,13 @@ export default function MarcaList({ marcas, modelos, setMarcas, children }: Marc
                                     <button onClick={handleCancelarEdit} className="bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded">Cancelar</button>
                                 </div>
                             ) : confirmarDeletId === m.id ? (
-                                <div className="flex flex-col gap-2">
+                                <>
                                     {relacionados.length > 0 ? (
-                                        <>
+                                        <div className="flex flex-col gap-2">
                                             <span className="text-red-600 font-medium">
                                                 O modelo "{m.nome}" não pode ser removido enquanto houver modelos associados.
                                             </span>
-                                            <div className="bg-red-50 border border-red-200 rounded-lg p-2 text-sm text-gray-700">
+                                            <div className="bg-gray-50 border border-red-200 rounded-lg p-2 text-sm text-gray-700 mt-1">
                                                 <p className="font-semibold text-red-700 mb-1">
                                                     {relacionados.length === 1
                                                         ? "O seguinte modelo precisa ser excluído antes:"
@@ -111,13 +113,37 @@ export default function MarcaList({ marcas, modelos, setMarcas, children }: Marc
                                                     ))}
                                                 </ul>
                                             </div>
-                                        </>
+                                            <div className="flex justify-end my-1">
+                                                <button
+                                                    onClick={handleCancelarDelet}
+                                                    className="bg-gray-300 hover:bg-gray-400 text-gray-800 rounded-md font-semibold px-2 py-1"
+                                                >
+                                                    Cancelar
+                                                </button>
+                                            </div>
+                                        </div>
                                     ) : (
-                                         <span className="text-red-600 font-medium">
-                                            Tem certeza que deseja remover a marca "{m.nome}"?
-                                        </span>
+                                        <div className="flex gap-2 items-center">
+                                            <span className="text-red-600 font-medium">
+                                                Tem certeza que deseja remover a marca "{m.nome}"?
+                                            </span>
+                                            <div className="flex flex-2 gap-2 items-center justify-end">
+                                                <button
+                                                    onClick={() => handleDelete(m.id)}
+                                                    className="bg-red-600 hover:bg-red-700 text-white rounded-md font-semibold px-2 py-1"
+                                                >
+                                                    Confirmar
+                                                </button>
+                                                <button
+                                                    onClick={handleCancelarDelet}
+                                                    className="bg-gray-300 hover:bg-gray-400 text-gray-800 rounded-md font-semibold px-2 py-1"
+                                                >
+                                                    Cancelar
+                                            </button>
+                                            </div>
+                                        </div>
                                     )}
-                                    <div className="flex gap-2 mt-2">
+                                    {/* <div className="flex flex-1 gap-2 mt-2">
                                         {relacionados.length === 0 && (
                                             <button
                                                 onClick={() => handleDelete(m.id)}
@@ -132,8 +158,8 @@ export default function MarcaList({ marcas, modelos, setMarcas, children }: Marc
                                         >
                                             Cancelar
                                         </button>
-                                    </div>
-                                </div>
+                                    </div> */}
+                                </>
                             ) : (
                                 <div className="flex flex-1 justify-between items-center">
                                     <span className="text-gray-700">{m.nome}</span>

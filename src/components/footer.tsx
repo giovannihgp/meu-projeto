@@ -18,7 +18,7 @@ export default function Footer() {
                     </a>
                 </div>
                 <p className="tracking-wide">
-                    © {new Date().getFullYear()} <span className="font-medium text-blue-600">Giovanni</span>. Todos os direitos reservados.
+                    © {new Date().getFullYear()} <span className="font-medium text-blue-600">Auto</span><span className="text-gray-500 font-medium">Hub</span> — Todos os direitos reservados.
                 </p>
             </div>
         </footer>
